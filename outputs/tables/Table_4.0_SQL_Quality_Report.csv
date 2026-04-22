@@ -1,0 +1,13 @@
+check,value
+total_records,30000.0
+duplicate_client_ids,0.0
+missing_demographics,0.0
+undocumented_education,345.0
+undocumented_marriage,54.0
+undocumented_pay_codes,25939.0
+zero_limit_records,0.0
+min_limit,10000.0
+max_limit,1000000.0
+default_rate_pct,22.12
+n_defaults,6636.0
+referential_integrity_breaches,0.0

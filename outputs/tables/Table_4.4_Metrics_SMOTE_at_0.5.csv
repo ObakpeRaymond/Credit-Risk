@@ -1,0 +1,4 @@
+Model,Threshold,Accuracy,Precision,Recall,F1,AUC-ROC,AUC-PR,Brier
+Logistic Regression,0.5,0.7322,0.4252,0.5998,0.4977,0.7227,0.4883,0.1947
+Random Forest,0.5,0.7885,0.5213,0.535,0.5281,0.7708,0.5495,0.1564
+XGBoost,0.5,0.7912,0.5289,0.5109,0.5197,0.7692,0.5408,0.1578

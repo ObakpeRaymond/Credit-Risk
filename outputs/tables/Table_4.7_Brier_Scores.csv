@@ -1,0 +1,4 @@
+Model,Brier (raw),Brier (Platt),Improvement,Improvement (%)
+Logistic Regression,0.1947,0.1463,0.0484,24.87
+Random Forest,0.1564,0.1396,0.0168,10.77
+XGBoost,0.1578,0.1379,0.0199,12.59

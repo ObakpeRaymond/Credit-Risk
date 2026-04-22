@@ -1,0 +1,5 @@
+MARRIAGE,marriage_label,n_clients,n_defaults,default_rate_pct
+0,Unknown,54,5,9.26
+1,Married,13659,3206,23.47
+2,Single,15964,3341,20.93
+3,Others,323,84,26.01

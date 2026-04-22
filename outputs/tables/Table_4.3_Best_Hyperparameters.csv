@@ -1,0 +1,7 @@
+Model,Variant,CV AUC-ROC,Best params
+Logistic Regression,SMOTE,0.7395,"{'C': 0.001, 'penalty': 'l2'}"
+Logistic Regression,No-SMOTE,0.761,"{'penalty': 'l2', 'C': 10.0}"
+Random Forest,SMOTE,0.7786,"{'n_estimators': 300, 'max_depth': 10, 'max_features': 'log2', 'min_samples_split': 5}"
+Random Forest,No-SMOTE,0.7852,"{'n_estimators': 300, 'min_samples_split': 5, 'max_features': 'log2', 'max_depth': 10}"
+XGBoost,SMOTE,0.7741,"{'learning_rate': 0.01, 'max_depth': 7, 'n_estimators': 200, 'subsample': 0.8, 'colsample_bytree': 0.8, 'reg_lambda': 5.0, 'min_child_weight': 3}"
+XGBoost,No-SMOTE,0.7872,"{'subsample': 0.8, 'reg_lambda': 5.0, 'n_estimators': 300, 'min_child_weight': 3, 'max_depth': 5, 'learning_rate': 0.01, 'colsample_bytree': 0.8}"
